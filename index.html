@@ -257,9 +257,9 @@
       .hero-panel {
         display: grid;
         grid-template-columns: 1.15fr 0.85fr;
-        gap: 48px;
+        gap: 0px;
         align-items: center;
-        padding: 48px;
+        padding: 0px 48px 48px;
       }
 
       .hero h1 {
@@ -412,7 +412,7 @@
 
       .about-grid {
         display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(280px, 1fr);
+        grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 24px;
         align-items: start;
       }
@@ -425,7 +425,7 @@
 
       .realization-item > .instagram-grid-image,
       .realization-item > .reel-media {
-        width: 90%;
+        width: 100%;
         margin-inline: auto;
       }
 
@@ -685,7 +685,7 @@
       }
 
       .realization-metrics .metric-card {
-        padding: 22px;
+        padding: 19px;
         background: var(--sage-light);
         border: 1px solid rgba(13, 32, 24, 0.12);
         box-shadow: 0 14px 34px rgba(13, 32, 24, 0.12);
@@ -693,17 +693,19 @@
       }
 
       .realization-metrics .metric-card-header {
-        margin-bottom: 18px;
+        margin-bottom: 14px;
         border-bottom-color: rgba(13, 32, 24, 0.14);
       }
 
       .realization-metrics .stats-row {
-        gap: 16px 10px;
+        gap: 10px;
       }
 
       .realization-metrics .metric-note {
-        margin-top: 18px;
-        padding-top: 12px;
+        margin-top: 15px;
+        padding-top: 8px;
+        font-size: 0.82rem;
+        line-height: 1.4;
       }
 
       .realization-metrics .metric-card-header h3,
@@ -980,7 +982,7 @@
       /* RESPONSIVE */
       @media (max-width: 920px) {
         .hero-panel {
-          padding: 34px;
+          padding: 24px 34px 34px;
         }
         .hero-photo {
           margin-bottom: -34px;
@@ -1014,7 +1016,7 @@
         }
         .hero-panel {
           padding: 28px 22px;
-          gap: 30px;
+          gap: 10px;
         }
         .hero-photo {
           max-width: 352px;
@@ -1059,12 +1061,12 @@
             <h1>Cześć,<br />tu Agata</h1>
             <p class="role">Content | Social Media | Marketing</p>
             <p class="hero-intro">
-              Moja droga w&nbsp;marketingu zaczęła się od pisania, a&nbsp;naturalnie
-              rozrosła o&nbsp;social media, kampanie reklamowe i&nbsp;komunikację
-              wizerunkową. Ta ścieżka daje mi coś, co lubię najbardziej:
-              umiejętność spinania różnych kanałów w&nbsp;jedną opowieść.
-              Wspieram marki i&nbsp;ekspertów w&nbsp;budowaniu trwałej obecności
-              w&nbsp;sieci.
+              Moja droga w&nbsp;marketingu zaczęła się od pisania,
+              a&nbsp;naturalnie rozrosła o&nbsp;social media, kampanie reklamowe
+              i&nbsp;komunikację wizerunkową. Ta ścieżka daje mi coś, co lubię
+              najbardziej: umiejętność spinania różnych kanałów w&nbsp;jedną
+              opowieść. Wspieram marki i&nbsp;ekspertów w&nbsp;budowaniu trwałej
+              obecności w&nbsp;sieci.
             </p>
           </div>
           <div class="hero-photo">
@@ -1167,8 +1169,8 @@
             </div>
             <h3 class="project-title">PR &amp; Komunikacja</h3>
             <p class="project-desc">
-              Kontakt z&nbsp;mediami, przygotowywanie briefów
-              oraz koordynacja zespołów i&nbsp;podwykonawców.
+              Kontakt z&nbsp;mediami, przygotowywanie briefów oraz koordynacja
+              zespołów i&nbsp;podwykonawców.
             </p>
           </article>
         </div>
@@ -1221,7 +1223,9 @@
                   <div class="stat-label">unikalnych odbiorców</div>
                 </div>
                 <div>
-                  <div class="stat-num" data-target="24" data-suffix="%">24%</div>
+                  <div class="stat-num" data-target="24" data-suffix="%">
+                    24%
+                  </div>
                   <div class="stat-label">C-level &amp; dyrektorzy</div>
                 </div>
                 <div>
@@ -1230,8 +1234,8 @@
                 </div>
               </div>
               <p class="metric-note">
-                Budowa wizerunku eksperta i&nbsp;obecności w&nbsp;social mediach.
-                Dane: 2026 rok, platforma: Linkedin. Dane zaokrąglone.
+                Budowa wizerunku eksperta i&nbsp;obecności w&nbsp;social
+                mediach. Dane: 2026 rok, platforma: Linkedin. Dane zaokrąglone.
               </p>
             </div>
 
@@ -1260,34 +1264,45 @@
     </section>
 
     <!-- 4. WSPÓŁPRACE -->
-    <section
-      class="media-section"
-      id="media"
-      aria-label="Współprace"
-    >
+    <section class="media-section" id="media" aria-label="Współprace">
       <div class="container">
         <div class="media-header">
           <h2>Współprace</h2>
           <p>
             Odpowiedzialność za kontakt, briefy dla grafika, stworzenie
             contentu, dostarczanie materiałów, dopilnowanie harmonogramu
-            publikacji i&nbsp;mierzenie wyników. Kliknięcie w&nbsp;element przenosi do
-            publikacji.
+            publikacji i&nbsp;mierzenie wyników. Kliknięcie w&nbsp;element
+            przenosi do publikacji.
           </p>
         </div>
       </div>
 
       <div class="container">
         <div class="publication-grid">
-          <a class="logo-pill" href="https://www.forbes.at/artikel/das-ende-teurer-computer-vision-projekte" target="_blank" rel="noopener noreferrer">
+          <a
+            class="logo-pill"
+            href="https://www.forbes.at/artikel/das-ende-teurer-computer-vision-projekte"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <span class="logo-forbes">Forbes</span>
           </a>
 
-          <a class="logo-pill" href="https://businessinsider.com.pl/biznes/ai-nie-zastapi-programistow-zmieni-jednak-to-kto-bedzie-naprawde-potrzebny-w-it/l4hz8jv" target="_blank" rel="noopener noreferrer">
+          <a
+            class="logo-pill"
+            href="https://businessinsider.com.pl/biznes/ai-nie-zastapi-programistow-zmieni-jednak-to-kto-bedzie-naprawde-potrzebny-w-it/l4hz8jv"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <span class="logo-bi">Business<br />Insider</span>
           </a>
 
-          <a class="logo-pill" href="https://porozmawiajmyoit.pl/poit-311-spec-driven-development-w-realnym-projekcie-gdzie-konczy-sie-eksperyment-a-zaczyna-odpowiedzialnosc/" target="_blank" rel="noopener noreferrer">
+          <a
+            class="logo-pill"
+            href="https://porozmawiajmyoit.pl/poit-311-spec-driven-development-w-realnym-projekcie-gdzie-konczy-sie-eksperyment-a-zaczyna-odpowiedzialnosc/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <svg
               width="24"
               height="24"
@@ -1311,13 +1326,21 @@
             </div>
           </a>
 
-          <a class="logo-pill"
+          <a
+            class="logo-pill"
             href="https://itwiz.pl/polski-notatnik-spotkan-cicada-przetwarza-nagrania-bez-wysylania-ich-do-chmury/"
-            target="_blank" rel="noopener noreferrer">
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <span class="logo-itwiz">IT<span>wiz</span></span>
           </a>
 
-          <a class="logo-pill" href="https://www.youtube.com/watch?v=D7nskYsJNLc&amp;themeRefresh=1" target="_blank" rel="noopener noreferrer">
+          <a
+            class="logo-pill"
+            href="https://www.youtube.com/watch?v=D7nskYsJNLc&amp;themeRefresh=1"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <svg
               width="20"
               height="20"
@@ -1337,7 +1360,12 @@
             <span class="logo-fc">Future Collars</span>
           </a>
 
-          <a class="logo-pill" href="https://cyfrowa.rp.pl/ai/art45050541-od-danych-do-decyzji-jak-technologia-pomaga-firmom-wykorzystac-wlasna-wiedze" target="_blank" rel="noopener noreferrer">
+          <a
+            class="logo-pill"
+            href="https://cyfrowa.rp.pl/ai/art45050541-od-danych-do-decyzji-jak-technologia-pomaga-firmom-wykorzystac-wlasna-wiedze"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <span class="logo-rp">Rzeczpospolita</span>
           </a>
         </div>
